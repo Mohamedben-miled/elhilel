@@ -1,0 +1,48 @@
+PROMPT FOR AI IMAGE GENERATION TOOLS (Midjourney, DALL-E, Stable Diffusion, etc.)
+
+---
+
+A premium, cinematic photograph of an industrial cardboard packaging manufacturing workspace. Large industrial worktable in the foreground with multiple types of cardboard packaging - compact and corrugated cardboard sheets, stacked boxes, folded cartons, and raw material samples. Subtle professional tools visible: metal ruler, cutting guides, material swatches. Clean, controlled industrial environment in the background with soft directional lighting from top-left. Photorealistic, neutral color grading, premium industrial photography style. No people, no text, no logos. Rich detail across entire frame with clear depth layers (foreground, midground, background). Wide framing suitable for website hero use. Mood: precision, reliability, industrial confidence, calm professionalism. Shot with professional lighting, high resolution, clean composition. Style: Apple product photography meets industrial documentary photography.
+
+---
+
+KEYWORDS TO INCLUDE:
+- Industrial cardboard packaging workspace
+- Professional worktable with cardboard materials
+- Stacked boxes and cartons
+- Raw cardboard sheets (compact and corrugated)
+- Subtle tools: ruler, cutting guide, samples
+- Clean industrial environment
+- Soft directional lighting
+- Photorealistic, premium photography
+- Neutral color grading
+- Wide framing, cinematic composition
+- Rich detail, no empty zones
+- Depth and layering
+
+---
+
+KEYWORDS TO AVOID:
+- Mockup
+- 3D render
+- Illustration
+- People
+- Text
+- Logos
+- Floating objects
+- Dramatic effects
+- Empty spaces
+- Clutter
+
+---
+
+ASPECT RATIO: 16:9 (3840×2160px or similar)
+
+---
+
+STYLE REFERENCES:
+- Apple product photography (clean, premium)
+- Industrial documentary photography (authentic, real)
+- Professional product photography (controlled lighting)
+- Architectural photography (composition, depth)
+
